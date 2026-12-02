@@ -42,7 +42,7 @@ class AllRatesTodayDriver implements ExchangeRateDriver
      */
     public function currencies(): array
     {
-        $cacheKey = 'currencies';
+        $cacheKey = $this->namespaceCacheKey(cacheKey: 'currencies');
 
         if ($cachedExchangeRate = $this->sharedDriverLogicHandler->attemptToResolveFromCache($cacheKey)) {
             return $cachedExchangeRate;
@@ -74,7 +74,9 @@ class AllRatesTodayDriver implements ExchangeRateDriver
             $this->ensureApiKeyIsSet();
         }
 
-        $cacheKey = $this->cacheRepository->buildCacheKey($from, $to, $date ?? Carbon::now());
+        $cacheKey = $this->namespaceCacheKey(
+            $this->cacheRepository->buildCacheKey($from, $to, $date ?? Carbon::now()),
+        );
 
         if ($cachedExchangeRate = $this->sharedDriverLogicHandler->attemptToResolveFromCache($cacheKey)) {
             // If the exchange rate has been retrieved from the cache as a
@@ -106,7 +108,9 @@ class AllRatesTodayDriver implements ExchangeRateDriver
     ): array {
         $this->sharedDriverLogicHandler->validateExchangeRateBetweenDateRangeInput($from, $to, $date, $endDate);
 
-        $cacheKey = $this->cacheRepository->buildCacheKey($from, $to, $date, $endDate);
+        $cacheKey = $this->namespaceCacheKey(
+            $this->cacheRepository->buildCacheKey($from, $to, $date, $endDate),
+        );
 
         if ($cachedExchangeRate = $this->sharedDriverLogicHandler->attemptToResolveFromCache($cacheKey)) {
             return $cachedExchangeRate;
@@ -188,6 +192,17 @@ class AllRatesTodayDriver implements ExchangeRateDriver
                 'Historical exchange rates need an API key. Set the laravel-exchange-rates.api_key config value.'
             );
         }
+    }
+
+    /**
+     * The API results may sometimes be different depending on whether an API key is used
+     * or not. So lets namespace the cache key so they are kept separate.
+     */
+    private function namespaceCacheKey(string $cacheKey): string
+    {
+        $mode = $this->requestBuilder->hasApiKey() ? 'keyed' : 'keyless';
+
+        return 'all-rates-today_'.$mode.'_'.$cacheKey;
     }
 
     /**

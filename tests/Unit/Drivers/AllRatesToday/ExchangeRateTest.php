@@ -29,7 +29,7 @@ final class ExchangeRateTest extends TestCase
         $rate = (new AllRatesTodayDriver($requestBuilderMock))->exchangeRate('EUR', 'GBP');
 
         $this->assertSame(0.86158, $rate);
-        $this->assertEquals(0.86158, Cache::get('laravel_xr_EUR_GBP_'.now()->format('Y-m-d')));
+        $this->assertEquals(0.86158, Cache::get('laravel_xr_all-rates-today_keyless_EUR_GBP_'.now()->format('Y-m-d')));
     }
 
     /** @test */
@@ -104,7 +104,7 @@ final class ExchangeRateTest extends TestCase
     /** @test */
     public function cached_exchange_rate_is_returned_if_it_exists(): void
     {
-        Cache::forever('laravel_xr_EUR_GBP_'.now()->format('Y-m-d'), 0.123456);
+        Cache::forever('laravel_xr_all-rates-today_keyless_EUR_GBP_'.now()->format('Y-m-d'), 0.123456);
 
         $requestBuilderMock = $this->requestBuilder(hasApiKey: false);
         $requestBuilderMock->expects('makeRequest')->never();

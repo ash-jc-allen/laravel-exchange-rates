@@ -26,7 +26,7 @@ final class CurrenciesTest extends TestCase
         $currencies = (new AllRatesTodayDriver($requestBuilderMock))->currencies();
 
         $this->assertEquals(['USD', 'EUR', 'GBP'], $currencies);
-        $this->assertNotNull(Cache::get('laravel_xr_currencies'));
+        $this->assertNotNull(Cache::get('laravel_xr_all-rates-today_keyless_currencies'));
     }
 
     /** @test */
@@ -53,9 +53,10 @@ final class CurrenciesTest extends TestCase
     /** @test */
     public function cached_currencies_are_returned_if_they_are_in_the_cache(): void
     {
-        Cache::forever('laravel_xr_currencies', ['CUR1', 'CUR2', 'CUR3']);
+        Cache::forever('laravel_xr_all-rates-today_keyless_currencies', ['CUR1', 'CUR2', 'CUR3']);
 
         $requestBuilderMock = Mockery::mock(RequestBuilder::class);
+        $requestBuilderMock->allows('hasApiKey')->andReturnFalse();
         $requestBuilderMock->expects('makeRequest')->never();
 
         $currencies = (new AllRatesTodayDriver($requestBuilderMock))->currencies();
