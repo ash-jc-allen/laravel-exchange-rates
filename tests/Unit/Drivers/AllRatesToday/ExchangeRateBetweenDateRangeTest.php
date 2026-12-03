@@ -25,7 +25,7 @@ final class ExchangeRateBetweenDateRangeTest extends TestCase
                 'source' => 'EUR',
                 'target' => 'GBP',
                 'from' => '2026-10-01',
-                'to' => '2026-10-02',
+                'to' => '2026-10-03',
                 'group' => 'day',
             ]])
             ->once()
@@ -40,17 +40,49 @@ final class ExchangeRateBetweenDateRangeTest extends TestCase
     /** @test */
     public function rates_for_many_currencies_are_requested_one_at_a_time(): void
     {
+        $date = Carbon::parse('2026-10-01');
+
         $requestBuilderMock = $this->requestBuilder(hasApiKey: true);
         $requestBuilderMock->expects('makeRequest')
+            ->withArgs(fn (string $path, array $params): bool => $path === '/v1/rates'
+                && $params['from'] === '2026-10-01'
+                && $params['to'] === '2026-10-02'
+                && in_array($params['target'], ['GBP', 'USD'], true))
             ->twice()
             ->andReturnUsing(fn (string $path, array $params): Response => $params['target'] === 'GBP'
                 ? $this->series('GBP', ['2026-10-01' => 0.86])
                 : $this->series('USD', ['2026-10-01' => 1.1]));
 
         $rates = (new AllRatesTodayDriver($requestBuilderMock))
-            ->exchangeRateBetweenDateRange('EUR', ['GBP', 'USD'], Carbon::parse('2026-10-01'), Carbon::parse('2026-10-01'));
+            ->exchangeRateBetweenDateRange('EUR', ['GBP', 'USD'], $date, $date);
 
         $this->assertSame(['2026-10-01' => ['GBP' => 0.86, 'USD' => 1.1]], $rates);
+        $this->assertSame('2026-10-01 00:00:00', $date->format('Y-m-d H:i:s'));
+    }
+
+    /** @test */
+    public function a_single_day_range_includes_the_requested_day_without_mutating_the_end_date(): void
+    {
+        $date = Carbon::parse('2025-12-31');
+        $endDate = Carbon::parse('2025-12-31 12:34:56');
+
+        $requestBuilderMock = $this->requestBuilder(hasApiKey: true);
+        $requestBuilderMock->expects('makeRequest')
+            ->withArgs(['/v1/rates', [
+                'source' => 'EUR',
+                'target' => 'GBP',
+                'from' => '2025-12-31',
+                'to' => '2026-01-01',
+                'group' => 'day',
+            ]])
+            ->once()
+            ->andReturn($this->series('GBP', ['2025-12-31' => 0.86]));
+
+        $rates = (new AllRatesTodayDriver($requestBuilderMock))
+            ->exchangeRateBetweenDateRange('EUR', 'GBP', $date, $endDate);
+
+        $this->assertSame(['2025-12-31' => 0.86], $rates);
+        $this->assertSame('2025-12-31 12:34:56', $endDate->format('Y-m-d H:i:s'));
     }
 
     /** @test */

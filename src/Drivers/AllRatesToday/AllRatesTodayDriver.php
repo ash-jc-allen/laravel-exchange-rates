@@ -264,13 +264,17 @@ class AllRatesTodayDriver implements ExchangeRateDriver
     {
         $conversions = [];
 
+        // The API's end date is exclusive; the package's end date is inclusive.
+        // So we'll add a day to the end date to make it inclusive.
+        $exclusiveEndDate = $endDate->copy()->addDay()->format('Y-m-d');
+
         foreach ((array) $to as $target) {
             /** @var Response $result */
             $result = $this->requestBuilder->makeRequest('/v1/rates', [
                 'source' => $from,
                 'target' => $target,
                 'from' => $date->format('Y-m-d'),
-                'to' => $endDate->format('Y-m-d'),
+                'to' => $exclusiveEndDate,
                 'group' => 'day',
             ]);
 

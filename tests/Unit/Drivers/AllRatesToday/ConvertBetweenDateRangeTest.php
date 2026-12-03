@@ -20,6 +20,13 @@ final class ConvertBetweenDateRangeTest extends TestCase
         $requestBuilderMock = Mockery::mock(RequestBuilder::class);
         $requestBuilderMock->allows('hasApiKey')->andReturnTrue();
         $requestBuilderMock->expects('makeRequest')
+            ->withArgs(['/v1/rates', [
+                'source' => 'EUR',
+                'target' => 'GBP',
+                'from' => '2026-10-01',
+                'to' => '2026-10-03',
+                'group' => 'day',
+            ]])
             ->once()
             ->andReturn(new Response([
                 ['rate' => 0.5, 'source' => 'EUR', 'target' => 'GBP', 'time' => '2026-10-01T23:59:59+00:00'],
