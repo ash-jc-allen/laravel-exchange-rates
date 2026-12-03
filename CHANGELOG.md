@@ -4,6 +4,7 @@
 
 - Added support for AllRatesToday API. [#179](https://github.com/ash-jc-allen/laravel-exchange-rates/pull/179)
 - Pinned GitHub Actions services to specific versions. [#177](https://github.com/ash-jc-allen/laravel-exchange-rates/pull/177)
+- Allow GitHub Actions workflows to install dependencies with known advisories. [#180](https://github.com/ash-jc-allen/laravel-exchange-rates/pull/180)
 
 **v7.11.0 (released 2026-03-13):**
 
