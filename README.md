@@ -380,8 +380,6 @@ The following drivers are available with the package:
 | CurrencyBeacon          | `currency-beacon`         | [https://currencybeacon.com/](https://currencybeacon.com/)                                                                                |
 | AllRatesToday           | `all-rates-today`         | [https://allratestoday.com](https://allratestoday.com)                                                                                    |
 
-The `all-rates-today` driver works without an API key, using the latest European Central Bank reference rates (about 30 currencies). Calls with a date or a date range throw an `ExchangeRateException` unless `EXCHANGE_RATES_API_KEY` is set, and historical rates also need a plan that includes them. Each currency in a date range is a separate request. If you display the keyless rates on a public page, the provider's [terms](https://allratestoday.com/terms/#attribution) require an attribution link.
-
 ### Validation Rule
 
 Laravel Exchange Rates comes with its own `ValidCurrency` rule for validating currencies. This can be useful for if you need to be sure that a currency (maybe one provided by the user) is supported by at least one driver. The example below show how you can use the rule for validating the currency.
