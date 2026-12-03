@@ -72,6 +72,7 @@ Laravel Exchange Rates currently supports the following APIs:
 - [Exchange Rates Data API](https://apilayer.com/marketplace/exchangerates_data-api?fpr=ashley37)
 - [Exchange Rate Host](https://exchangerate.host/)
 - [CurrencyBeacon](https://currencybeacon.com/)
+- [AllRatesToday](https://allratestoday.com)
 
 ## Configuration
 
@@ -377,6 +378,7 @@ The following drivers are available with the package:
 | Exchange Rates Data API | `exchange-rates-data-api` | [https://apilayer.com/marketplace/exchangerates_data-api](https://apilayer.com/marketplace/exchangerates_data-api?fpr=ashley37)           |
 | Exchange Rate Host      | `exchange-rate-host`      | [https://exchangerate.host](https://exchangerate.host)                                                                                    |
 | CurrencyBeacon          | `currency-beacon`         | [https://currencybeacon.com/](https://currencybeacon.com/)                                                                                |
+| AllRatesToday           | `all-rates-today`         | [https://allratestoday.com](https://allratestoday.com)                                                                                    |
 
 ### Validation Rule
 
