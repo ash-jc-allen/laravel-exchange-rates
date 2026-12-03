@@ -1,5 +1,10 @@
 # Changelog
 
+**v7.12.0 (released 2026-12-03):**
+
+- Added support for AllRatesToday API. [#179](https://github.com/ash-jc-allen/laravel-exchange-rates/pull/179)
+- Pinned GitHub Actions services to specific versions. [#177](https://github.com/ash-jc-allen/laravel-exchange-rates/pull/177)
+
 **v7.11.0 (released 2026-03-13):**
 
 - Added support for Laravel 13. [#175](https://github.com/ash-jc-allen/laravel-exchange-rates/pull/175)
@@ -8,7 +13,7 @@
 
 **v7.10.0 (released 2025-10-17):**
 
-- Add`currency-beacon` driver in supported APIs comment in config file. [#170](https://github.com/ash-jc-allen/laravel-exchange-rates/pull/170)
+- Add `currency-beacon` driver in supported APIs comment in config file. [#170](https://github.com/ash-jc-allen/laravel-exchange-rates/pull/170)
 - Added `.gitattributes` file. [#173](https://github.com/ash-jc-allen/laravel-exchange-rates/pull/173)
 
 **v7.9.0 (released 2025-02-23):**
