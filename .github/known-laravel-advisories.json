@@ -35,6 +35,14 @@
         "apply": "block",
         "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits."
     },
+    "PKSA-nbbk-znnv-3y2b": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits."
+    },
+    "PKSA-273f-gxck-7gpy": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits."
+    },
     "PKSA-yxbx-3c9s-cjt9": {
         "apply": "block",
         "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits."
