@@ -46,5 +46,129 @@
     "PKSA-yxbx-3c9s-cjt9": {
         "apply": "block",
         "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits."
+    },
+    "PKSA-8xww-thk8-8pd2": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-c7rh-m4h3-jw44"
+    },
+    "PKSA-72qz-99bg-gc1h": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-jrc9-gpx2-4p3r"
+    },
+    "PKSA-9k58-88tz-n56v": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-w89r-9vfr-qfrm"
+    },
+    "PKSA-t3j2-z489-s8s7": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-4829-mfp9-g3rr"
+    },
+    "PKSA-3hwq-8887-7jyg": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-mgcq-m6gm-6rf9"
+    },
+    "PKSA-5dj2-fd25-jhbd": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-95r9-r7qm-3h5q"
+    },
+    "PKSA-wc5q-4dzj-9kcd": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-584h-q53v-xhgf"
+    },
+    "PKSA-xdzw-wz88-g4fr": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-ghf7-h74p-xxrm"
+    },
+    "PKSA-h3t8-9js4-fnmt": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-fm9p-5jp3-v552"
+    },
+    "PKSA-7567-ypy7-f3yn": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-c25c-x5r7-2v5m"
+    },
+    "PKSA-sr9t-nhyt-2gqs": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-ch34-gjmh-c4hp"
+    },
+    "PKSA-sgm8-1xcp-bj7c": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-ww2c-pqp9-rvrq"
+    },
+    "PKSA-16fm-tg19-kz9f": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-h84h-g58v-xg2h"
+    },
+    "PKSA-4zx3-v5y3-4kd2": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-hxc4-wvjf-r59p"
+    },
+    "PKSA-c3qv-pyjx-rn63": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-hv67-wfqj-w9xv"
+    },
+    "PKSA-zqv1-wb2k-m778": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-cgwv-q695-mj8g"
+    },
+    "PKSA-6gnv-zb3x-x4nv": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-f3ph-5p6j-34xr"
+    },
+    "PKSA-nrwf-drgv-dtyn": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-wwq3-m3j5-wv66"
+    },
+    "PKSA-7fhc-d1t3-wccc": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-h2hg-mfj4-rg7q"
+    },
+    "PKSA-4wqj-2k6d-zyg3": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-gvpq-g4gw-8p4x"
+    },
+    "PKSA-3x2y-3rbt-8qtd": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-9966-43cq-4mpr"
+    },
+    "PKSA-xggw-63vc-6cjz": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-cvfq-f547-rv2g"
+    },
+    "PKSA-zz6c-99qn-3hnd": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-5xc4-gpwg-p8wq"
+    },
+    "PKSA-2jm5-zg8t-gmsk": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-559m-v249-7qw2"
+    },
+    "PKSA-gzfy-jkc7-87gz": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-hmj2-jgmw-v4m4"
+    },
+    "PKSA-z7tc-rpn4-1cc2": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-6rv8-qj5v-p8ch"
+    },
+    "PKSA-ttj4-387d-f4dg": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-v5ch-g375-82r6"
+    },
+    "PKSA-ckqv-7yzv-gvdp": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-vfxr-r8f8-gfmp"
+    },
+    "PKSA-qvhs-ry2j-51w5": {
+        "apply": "block",
+        "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-6pxv-c29g-cc5h"
+    },
+    "PKSA-f7y1-63y2-26n7": {
+        "apply": "block",
+        "reason": "Allow Carbon 2 required by Laravel 9/10 in compatibility CI; keep audit reporting enabled. https://github.com/CarbonPHP/carbon/security/advisories/GHSA-2v85-79j8-g549"
+    },
+    "PKSA-4m8w-st5d-6d84": {
+        "apply": "block",
+        "reason": "Allow Carbon 2 required by Laravel 9/10 in compatibility CI; keep audit reporting enabled. https://github.com/CarbonPHP/carbon/security/advisories/GHSA-5m4p-gmwq-gpww"
     }
 }
