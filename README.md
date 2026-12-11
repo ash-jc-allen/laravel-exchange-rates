@@ -636,7 +636,7 @@ composer test
 
 ## Security
 
-If you find any security related issues, please contact me directly at [mail@ashallendesign.co.uk](mailto:mail@ashallendesign.co.uk) to report it.
+Please see the [security policy](SECURITY.md) for supported versions and reporting guidelines.
 
 ## Contribution
 
