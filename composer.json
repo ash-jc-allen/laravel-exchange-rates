@@ -19,7 +19,7 @@
   "require": {
     "php": "^8.2",
     "nesbot/carbon": "^2.0|^3.0",
-    "guzzlehttp/guzzle": "^7.0",
+    "guzzlehttp/guzzle": "^7.0 || ^8.0",
     "illuminate/container": "^9.0|^10.0|^11.0|^12.0|^13.0",
     "illuminate/cache": "^9.0|^10.0|^11.0|^12.0|^13.0",
     "ext-json": "*"
