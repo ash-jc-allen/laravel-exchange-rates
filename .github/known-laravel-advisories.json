@@ -162,5 +162,13 @@
     "PKSA-qvhs-ry2j-51w5": {
         "apply": "block",
         "reason": "Allow Laravel 9/10/11 compatibility testing in CI; keep reporting this advisory in audits. https://github.com/laravel/framework/security/advisories/GHSA-6pxv-c29g-cc5h"
+    },
+    "PKSA-f7y1-63y2-26n7": {
+        "apply": "block",
+        "reason": "Allow Carbon 2 required by Laravel 9/10 in compatibility CI; keep audit reporting enabled. https://github.com/CarbonPHP/carbon/security/advisories/GHSA-2v85-79j8-g549"
+    },
+    "PKSA-4m8w-st5d-6d84": {
+        "apply": "block",
+        "reason": "Allow Carbon 2 required by Laravel 9/10 in compatibility CI; keep audit reporting enabled. https://github.com/CarbonPHP/carbon/security/advisories/GHSA-5m4p-gmwq-gpww"
     }
 }
