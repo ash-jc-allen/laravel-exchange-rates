@@ -1,5 +1,11 @@
 # Changelog
 
+**v7.13.0 (released 2026-12-14):**
+
+- Added support for Guzzle 8. [#184](https://github.com/ash-jc-allen/laravel-exchange-rates/pull/184)
+- Added a security policy and increased Dependabot coverage. [#181](https://github.com/ash-jc-allen/laravel-exchange-rates/pull/181)
+- Bumped `shivammathur/setup-php` and `actions/checkout` versions for CI workflows. [#182](https://github.com/ash-jc-allen/laravel-exchange-rates/pull/182), [#183](https://github.com/ash-jc-allen/laravel-exchange-rates/pull/183)
+
 **v7.12.0 (released 2026-12-03):**
 
 - Added support for AllRatesToday API. [#179](https://github.com/ash-jc-allen/laravel-exchange-rates/pull/179)
